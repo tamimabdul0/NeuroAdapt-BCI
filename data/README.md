@@ -1,0 +1,1 @@
+Download only the 30-second preprocessed sliding-window CSVs from https://tufts-hci-lab.github.io/code_and_datasets/fNIRS2MW.html. Extract one file per subject into data/tufts. Use the official recommended participant set and record exact inclusion criteria before scientific analysis. Do not commit participant data. The dataset is CC BY 4.0; cite Huang et al. (NeurIPS 2021).
